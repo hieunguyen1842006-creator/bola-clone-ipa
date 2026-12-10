@@ -1,0 +1,8 @@
+{
+  "package_sha256": "38acf5517d64f077b90f221c348bbb4c28d6ed0412f032ae10db865d2833d67e",
+  "key_unwrap_authenticated": true,
+  "key_fingerprint_matches": true,
+  "aad_bytes": 0,
+  "payload_gcm_authenticated": false,
+  "error": "Payload authentication failed with the supplied AAD. No plaintext accepted."
+}

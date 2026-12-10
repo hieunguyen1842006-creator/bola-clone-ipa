@@ -1,0 +1,8 @@
+require("libtdrlua")
+require("Kernel.Entry.print")
+require("Kernel.Entry.strict")
+require("Kernel.Entry.global")
+require("Kernel.Util.functions")
+require("Kernel.Common.Class")
+require("Kernel.Entry.Shortcuts")
+require("Kernel.Entry.Independent")

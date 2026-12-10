@@ -1,0 +1,5 @@
+{
+  "stack_underflow_files": [],
+  "unhandled_opcode_files": [],
+  "note": "Zero diagnostic events is a structural check. General source equivalence, external game APIs and game runtime behavior remain unverified."
+}

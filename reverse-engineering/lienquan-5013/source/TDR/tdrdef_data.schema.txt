@@ -1,0 +1,129 @@
+type ResDT_LingBaoLotteryColorParamas  // metadata file offset 0x3a0
+  tag_21 ParamaName; // record 0x4d0
+  tag_21 ParamaValue; // record 0x600
+
+type ResDT_LingBaoLotteryColorMatiralPlan  // metadata file offset 0x730
+  tag_21 MaterialName; // record 0x860
+  tag_21 MaterialPath; // record 0x990
+  tag_1 ColorParamas; // record 0xac0
+
+type ResLingBaoLotteryColorPlanConf  // metadata file offset 0xbf0
+  tag_8 ID; // record 0xd20
+  tag_21 Icon; // record 0xe50
+  tag_1 MatiralPlans; // record 0xf80
+
+type ResLingBaoAssetTypeUnlockConditionItem  // metadata file offset 0x10b0
+  tag_3 ConditionType; // record 0x11e0
+  tag_7 Param1; // record 0x1310
+  tag_7 Param2; // record 0x1440
+
+type ResSacredAnimalAssetType  // metadata file offset 0x1570
+  tag_8 ID; // record 0x16a0
+  tag_3 Type; // record 0x17d0
+  tag_21 Name; // record 0x1900
+  tag_3 IsShow; // record 0x1a30
+  tag_8 IconID; // record 0x1b60
+  tag_3 IsSuit; // record 0x1c90
+  tag_3 FormType; // record 0x1dc0
+  tag_8 ConditionCnt; // record 0x1ef0
+  tag_1 ConditionList; // record 0x2020
+  tag_21 UnlockPromptTextKey; // record 0x2150
+
+type ResSacredAnimalAssetSuit  // metadata file offset 0x2280
+  tag_8 ID; // record 0x23b0
+  tag_21 Name; // record 0x24e0
+  tag_21 Desc; // record 0x2610
+  tag_8 Icon; // record 0x2740
+  tag_3 Type; // record 0x2870
+  tag_8 AttributeBatchID; // record 0x29a0
+  tag_3 Quality; // record 0x2ad0
+  tag_8 BaseModleID; // record 0x2c00
+  tag_8 CustomeModleID; // record 0x2d30
+  tag_3 IsShow; // record 0x2e60
+  tag_21 LightPerfabPath; // record 0x2f90
+  tag_21 ScenePerfabPath; // record 0x30c0
+  tag_21 CoverCDN; // record 0x31f0
+  tag_8 ParentID; // record 0x3320
+  tag_3 FormType; // record 0x3450
+  tag_3 IsInitGive; // record 0x3580
+  tag_3 IsDefaultWear; // record 0x36b0
+  tag_8 ColorPlanID; // record 0x37e0
+  tag_21 Ip; // record 0x3910
+  tag_3 IsFixedSuit; // record 0x3a40
+  tag_8 AwardAnimLvl; // record 0x3b70
+  tag_21 ShareTxt; // record 0x3ca0
+  tag_3 IsShowRelationClothes; // record 0x3dd0
+  tag_3 VideoType; // record 0x3f00
+  tag_3 Features; // record 0x4030
+
+type ResSacredAnimalAssetAction  // metadata file offset 0x4160
+  tag_8 ID; // record 0x4290
+  tag_21 Name; // record 0x43c0
+  tag_21 Desc; // record 0x44f0
+  tag_8 Icon; // record 0x4620
+  tag_3 Type; // record 0x4750
+  tag_3 SubType; // record 0x4880
+  tag_3 Quality; // record 0x49b0
+  tag_21 AgePath; // record 0x4ae0
+  tag_21 ClipNames; // record 0x4c10
+  tag_8 ActionID; // record 0x4d40
+  tag_3 IsShow; // record 0x4e70
+
+type ResSacredAnimalSuitPart  // metadata file offset 0x4fa0
+  tag_8 ID; // record 0x50d0
+  tag_8 PartID; // record 0x5200
+  tag_8 FullBodyID; // record 0x5330
+
+type ResSacredAnimalPartInfo  // metadata file offset 0x5460
+  tag_8 ID; // record 0x5590
+  tag_21 Name; // record 0x56c0
+  tag_3 Type; // record 0x57f0
+  tag_3 SubType; // record 0x5920
+  tag_21 PartDetail; // record 0x5a50
+  tag_21 PartPath; // record 0x5b80
+  tag_21 BattlePartPath; // record 0x5cb0
+  tag_21 SlotsInfoSlotName; // record 0x5de0
+  tag_3 SlotsInfoSlotType; // record 0x5f10
+  tag_21 PartAnimationConfigPath; // record 0x6040
+  tag_21 GameShowAnimationRepaceName; // record 0x6170
+  tag_21 GameShowAnimationRepacePath; // record 0x62a0
+  tag_3 GameShowAnimationRepaceIndex; // record 0x63d0
+  tag_21 ThreeCShowAnimationRepaceName; // record 0x6500
+  tag_21 ThreeCAnimationRepacePath; // record 0x6630
+  tag_3 ThreeCAnimationRepaceIndex; // record 0x6760
+  tag_21 StyleName; // record 0x6890
+  tag_8 ColorPlanID; // record 0x69c0
+  tag_8 BattleColorPlanID; // record 0x6af0
+  tag_21 FaceTexPath1; // record 0x6c20
+  tag_21 FaceTexPath2; // record 0x6d50
+  tag_21 CustomeAnimationConfigRepacePath; // record 0x6e80
+  tag_8 ParentID; // record 0x6fb0
+  tag_3 FormType; // record 0x70e0
+  tag_3 IsDisplay; // record 0x7210
+  tag_3 IsFixedSuitPart; // record 0x7340
+  tag_3 Quality; // record 0x7470
+  tag_8 Icon; // record 0x75a0
+  tag_21 Ip; // record 0x76d0
+  tag_8 CustomMutexType; // record 0x7800
+  tag_8 AwardAnimLvl; // record 0x7930
+  tag_21 ShareTxt; // record 0x7a60
+  tag_3 IsDefault; // record 0x7b90
+  tag_3 VideoType; // record 0x7cc0
+  tag_3 IsGlobalColor; // record 0x7df0
+  tag_3 IsPackaged; // record 0x7f20
+  tag_21 PackagedPartPath; // record 0x8050
+
+type ResLingBaoDefaultPartInfo  // metadata file offset 0x8180
+  tag_3 ShapeType; // record 0x82b0
+  tag_8 SuitID; // record 0x83e0
+
+type ResLingBaoPartCustomMutex  // metadata file offset 0x8510
+  tag_8 ID; // record 0x8640
+  tag_8 MutexIDLeft; // record 0x8770
+  tag_8 MutexIDRight; // record 0x88a0
+
+type ResLingBaoFacePart  // metadata file offset 0x89d0
+  tag_3 ID; // record 0x8b00
+  tag_8 FacePartID; // record 0x8c30
+  tag_8 EmotionPartID; // record 0x8d60
+  tag_21 Name; // record 0x8e90

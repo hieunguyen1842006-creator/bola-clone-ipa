@@ -1,0 +1,117 @@
+type CSPkgHead  // metadata file offset 0x550
+  tag_8 MsgID; // record 0x680
+  tag_7 Version; // record 0x7b0
+  tag_8 SvrPkgSeq; // record 0x8e0
+  tag_8 Reserve; // record 0xa10
+
+type CSPKG_ACNT_HERO_WIN_RATE_REQ  // metadata file offset 0xb40
+  tag_7 Reserved; // record 0xc70
+
+type ArgDataValue  // metadata file offset 0xda0
+  tag_7 IntValue; // record 0xed0
+  tag_21 StringValue; // record 0x1000
+  tag_8 TimeStamp; // record 0x1130
+  tag_8 Grade; // record 0x1260
+
+type ArgData  // metadata file offset 0x1390
+  tag_3 Type; // record 0x14c0
+  tag_0 Value; // record 0x15f0
+
+type ArgList  // metadata file offset 0x1720
+  tag_3 Num; // record 0x1850
+  tag_1 Args; // record 0x1980
+
+type ResultInfo  // metadata file offset 0x1ab0
+  tag_7 ResultId; // record 0x1be0
+  tag_1 Args; // record 0x1d10
+
+type COMDT_HERO_WIN_RATE_INFO  // metadata file offset 0x1e40
+  tag_8 HeroID; // record 0x1f70
+  tag_8 STDWinNum; // record 0x20a0
+  tag_8 STDLoseNum; // record 0x21d0
+  tag_8 LadderWinNum; // record 0x2300
+  tag_8 LadderLoseNum; // record 0x2430
+  tag_8 MasterWinNum; // record 0x2560
+  tag_8 MasterLoseNum; // record 0x2690
+  tag_8 STDGoldNum; // record 0x27c0
+  tag_8 STDSilverNum; // record 0x28f0
+  tag_8 LadderGoldNum; // record 0x2a20
+  tag_8 LadderSilverNum; // record 0x2b50
+  tag_8 MasterGoldNum; // record 0x2c80
+  tag_8 MasterSilverNum; // record 0x2db0
+  tag_8 STDMvpNum; // record 0x2ee0
+  tag_8 STDColorNum; // record 0x3010
+  tag_8 LadderColorNum; // record 0x3140
+  tag_8 MasterColorNum; // record 0x3270
+
+type COMDT_HERO_WIN_RATE_LIST  // metadata file offset 0x33a0
+  tag_8 WinRateNum; // record 0x34d0
+  tag_1 WinRateList; // record 0x3600
+
+type SCPKG_ACNT_HERO_WIN_RATE_RSP  // metadata file offset 0x3730
+  tag_1 Result; // record 0x3860
+  tag_1 HeroWinRateList; // record 0x3990
+
+type CSPKG_ALICE_RECOMMEND_BUY_REQ  // metadata file offset 0x3ac0
+  tag_8 ShopType; // record 0x3bf0
+  tag_8 ItemType; // record 0x3d20
+  tag_8 ItemID; // record 0x3e50
+  tag_8 ItemCnt; // record 0x3f80
+  tag_8 Discount; // record 0x40b0
+  tag_8 RecommendRuleID; // record 0x41e0
+  tag_8 CoinType; // record 0x4310
+
+type SCPKG_ALICE_RECOMMEND_BUY_RSP  // metadata file offset 0x4440
+  tag_1 ResultInfo; // record 0x4570
+  tag_8 ShopType; // record 0x46a0
+  tag_8 ItemType; // record 0x47d0
+  tag_8 ItemID; // record 0x4900
+  tag_8 ItemCnt; // record 0x4a30
+  tag_8 Discount; // record 0x4b60
+  tag_8 RecommendRuleID; // record 0x4c90
+
+type CSPKG_LINGBAO_CHG_NAME_REQ  // metadata file offset 0x4dc0
+  tag_21 Name; // record 0x4ef0
+
+type SCPKG_LINGBAO_CHG_NAME_RSP  // metadata file offset 0x5020
+  tag_1 Result; // record 0x5150
+  tag_21 Name; // record 0x5280
+  tag_8 LastChgNameTime; // record 0x53b0
+
+type COMDT_DIMENSION_ROLE_INFO  // metadata file offset 0x54e0
+  tag_3 Gender; // record 0x5610
+  tag_3 SkinColorID; // record 0x5740
+
+type CSPKG_CREATE_DIMENSION_MAP_ROLE_REQ  // metadata file offset 0x5870
+  tag_1 RoleInfo; // record 0x59a0
+
+type CSDT_DIMENSION_MAP_ROLE_INFO  // metadata file offset 0x5ad0
+  tag_3 HasRole; // record 0x5c00
+  tag_1 RoleInfo; // record 0x5d30
+
+type SCPKG_CREATE_DIMENSION_MAP_ROLE_RSP  // metadata file offset 0x5e60
+  tag_1 Result; // record 0x5f90
+  tag_1 DimensionMapInfo; // record 0x60c0
+
+type CSPKG_DIMENSION_CHG_GENDER_REQ  // metadata file offset 0x61f0
+  tag_3 Gender; // record 0x6320
+  tag_3 SkinColorID; // record 0x6450
+
+type SCPKG_DIMENSION_CHG_GENDER_RSP  // metadata file offset 0x6580
+  tag_1 Result; // record 0x66b0
+
+type CSPkgBody  // metadata file offset 0x67e0
+  tag_1 AcntHeroWinRateReq; // record 0x6910
+  tag_1 AcntHeroWinRateRsp; // record 0x6a40
+  tag_1 AliceRecommendBuyReq; // record 0x6b70
+  tag_1 AliceRecommendBuyRsp; // record 0x6ca0
+  tag_1 LingBaoChgNameReq; // record 0x6dd0
+  tag_1 LingBaoChgNameRsp; // record 0x6f00
+  tag_1 DimensionChgGenderReq; // record 0x7030
+  tag_1 DimensionChgGenderRsp; // record 0x7160
+  tag_1 CreateDimensionMapRoleReq; // record 0x7290
+  tag_1 CreateDimensionMapRoleRsp; // record 0x73c0
+
+type CSPkg  // metadata file offset 0x74f0
+  tag_1 PkgHead; // record 0x7620
+  tag_0 PkgData; // record 0x7750

@@ -1,0 +1,18 @@
+{
+  "decoded_zip_entries": 199,
+  "lua_sources_syntax_pass": 27,
+  "lua_bytecode_exact_roundtrips": 26,
+  "quickjs_source_syntax_pass": 169,
+  "quickjs_functions": 2878,
+  "quickjs_stack_underflow_events": 0,
+  "quickjs_unknown_opcode_events": 0,
+  "quickjs_asan_pass": 169,
+  "verified_tslib_helper_copies": 2,
+  "tslib_matched_instructions_per_copy": 360,
+  "tdr_types": 33,
+  "tdr_fields": 182,
+  "tdr_layout_static_asserts_pass": 215,
+  "tdr_protocol_selectors_crosschecked": 10,
+  "payload_gcm_authenticated": false,
+  "game_runtime_tested": false
+}

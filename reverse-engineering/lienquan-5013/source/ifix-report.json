@@ -1,0 +1,98 @@
+{
+  "input_sha256": "38acf5517d64f077b90f221c348bbb4c28d6ed0412f032ae10db865d2833d67e",
+  "payload_gcm_authenticated": false,
+  "embedded_replacement_digests_match": true,
+  "ifix": [
+    {
+      "file": "HeroSkin_1.bytes",
+      "blocks": 42,
+      "hooks": 30,
+      "instructions": 5192,
+      "raw_slots": 5196,
+      "inline_data_slots": 4,
+      "branch_target_errors": [],
+      "unresolved_opcodes": {},
+      "unresolved_instructions": 0,
+      "symbolic_errors": [],
+      "symbolic_stack_underflow_markers": 0,
+      "symbolic_untranslated_instructions": 0,
+      "embedded_lua_fragments": 0,
+      "roundtrip": true
+    },
+    {
+      "file": "HeroSkin_2.bytes",
+      "blocks": 6,
+      "hooks": 4,
+      "instructions": 749,
+      "raw_slots": 749,
+      "inline_data_slots": 0,
+      "branch_target_errors": [],
+      "unresolved_opcodes": {},
+      "unresolved_instructions": 0,
+      "symbolic_errors": [],
+      "symbolic_stack_underflow_markers": 0,
+      "symbolic_untranslated_instructions": 0,
+      "embedded_lua_fragments": 0,
+      "roundtrip": true
+    },
+    {
+      "file": "HeroSkin_3.bytes",
+      "blocks": 1,
+      "hooks": 1,
+      "instructions": 45,
+      "raw_slots": 45,
+      "inline_data_slots": 0,
+      "branch_target_errors": [],
+      "unresolved_opcodes": {},
+      "unresolved_instructions": 0,
+      "symbolic_errors": [],
+      "symbolic_stack_underflow_markers": 0,
+      "symbolic_untranslated_instructions": 0,
+      "embedded_lua_fragments": 0,
+      "roundtrip": true
+    },
+    {
+      "file": "HeroSkin_4.bytes",
+      "blocks": 46,
+      "hooks": 8,
+      "instructions": 4764,
+      "raw_slots": 4765,
+      "inline_data_slots": 1,
+      "branch_target_errors": [],
+      "unresolved_opcodes": {},
+      "unresolved_instructions": 0,
+      "symbolic_errors": [],
+      "symbolic_stack_underflow_markers": 0,
+      "symbolic_untranslated_instructions": 0,
+      "embedded_lua_fragments": 6,
+      "roundtrip": true
+    }
+  ],
+  "packages": {
+    "KernelLua.pkg.bytes": {
+      "dictionary_missing": 21,
+      "lua_decompiled": 5,
+      "text_source": 1
+    },
+    "TS.pkg.bytes": {
+      "dictionary_missing": 140,
+      "quickjs_bytecode_opcode_table_required": 31,
+      "text_source": 1
+    }
+  },
+  "missing_dictionary": {
+    "id_hex": "0x0B4355E7",
+    "id_decimal": 188962279,
+    "entries": 161
+  },
+  "quickjs": {
+    "raw_entries": 31,
+    "structure_parser": "legacy module layout, first user atom 226",
+    "source_recovery_verified": false,
+    "blocker": "Matching runtime opcode table required; stock candidate output is incorrect"
+  },
+  "license_runtime_test": {
+    "performed": false,
+    "reason": "No matching game/device runtime accessible; user key was not sent to any server or included in outputs"
+  }
+}

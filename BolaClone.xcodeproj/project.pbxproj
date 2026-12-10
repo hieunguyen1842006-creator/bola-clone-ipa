@@ -11,6 +11,7 @@
 		27E027EACDC1A36D1B1AF3F2 /* AES128.swift in Sources */ = {isa = PBXBuildFile; fileRef = 456F073F4276860F7877EA9C /* AES128.swift */; };
 		437C432C3100F39E7442C5BC /* BolaConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = 912A78ADFA871F220218F324 /* BolaConfig.swift */; };
 		35EDA72956F1EE78C0A17855 /* ContainerAccess.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E2549EF401BFB50FFC274B6 /* ContainerAccess.swift */; };
+		6FF0191C11F449ABA12C1D81 /* LocalGameFiles.swift in Sources */ = {isa = PBXBuildFile; fileRef = CD402667822D462B851A0628 /* LocalGameFiles.swift */; };
 		472765DE89D7161B61898CA1 /* Crypto.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E0B58EBC283B9F4C88207BF /* Crypto.swift */; };
 		EB3D94430293F0C125393EF9 /* DNSBlocklist.swift in Sources */ = {isa = PBXBuildFile; fileRef = 698A01B1050DE3CD8404334C /* DNSBlocklist.swift */; };
 		97896A84CE0C43A4F4CCD6B3 /* DNSManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = A9222109B431F10638302B19 /* DNSManager.swift */; };
@@ -69,6 +70,7 @@
 		456F073F4276860F7877EA9C /* AES128.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AES128.swift; sourceTree = "<group>"; };
 		912A78ADFA871F220218F324 /* BolaConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BolaConfig.swift; sourceTree = "<group>"; };
 		2E2549EF401BFB50FFC274B6 /* ContainerAccess.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContainerAccess.swift; sourceTree = "<group>"; };
+		CD402667822D462B851A0628 /* LocalGameFiles.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalGameFiles.swift; sourceTree = "<group>"; };
 		3E0B58EBC283B9F4C88207BF /* Crypto.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Crypto.swift; sourceTree = "<group>"; };
 		698A01B1050DE3CD8404334C /* DNSBlocklist.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DNSBlocklist.swift; sourceTree = "<group>"; };
 		A9222109B431F10638302B19 /* DNSManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DNSManager.swift; sourceTree = "<group>"; };
@@ -180,6 +182,7 @@
 				456F073F4276860F7877EA9C /* AES128.swift */,
 				912A78ADFA871F220218F324 /* BolaConfig.swift */,
 				2E2549EF401BFB50FFC274B6 /* ContainerAccess.swift */,
+				CD402667822D462B851A0628 /* LocalGameFiles.swift */,
 				3E0B58EBC283B9F4C88207BF /* Crypto.swift */,
 				698A01B1050DE3CD8404334C /* DNSBlocklist.swift */,
 				A9222109B431F10638302B19 /* DNSManager.swift */,
@@ -358,6 +361,7 @@
 				27E027EACDC1A36D1B1AF3F2 /* AES128.swift in Sources */,
 				437C432C3100F39E7442C5BC /* BolaConfig.swift in Sources */,
 				35EDA72956F1EE78C0A17855 /* ContainerAccess.swift in Sources */,
+				6FF0191C11F449ABA12C1D81 /* LocalGameFiles.swift in Sources */,
 				472765DE89D7161B61898CA1 /* Crypto.swift in Sources */,
 				EB3D94430293F0C125393EF9 /* DNSBlocklist.swift in Sources */,
 				97896A84CE0C43A4F4CCD6B3 /* DNSManager.swift in Sources */,

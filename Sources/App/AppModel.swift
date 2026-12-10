@@ -1429,3 +1429,81 @@ public enum Language: String, CaseIterable, Identifiable {
     public var display: String { self == .vi ? "Tiếng Việt" : "English" }
     public var flag: String { self == .vi ? "🇻🇳" : "🇺🇸" }
 }
+
+// MARK: - Nhập file cục bộ theo manifest
+extension AppModel {
+    private func localFilesLocation(for target: GameTarget) throws -> (URL, URL) {
+        guard let documents = access.documentsPath(for: target) else {
+            throw LocalGameFileError("Chưa truy cập được Documents của \(target.name)")
+        }
+        guard let ownDocuments = FileManager.default.urls(for: .documentDirectory, in: .userDomainMask).first else {
+            throw LocalGameFileError("Không tìm thấy thư mục backup của Bola")
+        }
+        return (URL(fileURLWithPath: documents, isDirectory: true),
+                ownDocuments.appendingPathComponent("LocalGameFileBackups", isDirectory: true))
+    }
+
+    public func importLocalGameFiles(from url: URL) {
+        guard !busy else { return }
+        guard gate.lease != nil else { toast("Nhập key trước khi nạp file"); return }
+        let target = game
+        do {
+            let (documents, backups) = try localFilesLocation(for: target)
+            let ids = target.bundleIDs
+            busy = true
+            statusText = "Đang kiểm tra và nhập file cục bộ…"
+            Task {
+                defer { busy = false }
+                do {
+                    let paths = try await Task.detached(priority: .userInitiated) {
+                        #if canImport(UIKit)
+                        let scoped = url.startAccessingSecurityScopedResource()
+                        defer { if scoped { url.stopAccessingSecurityScopedResource() } }
+                        #endif
+                        let size = try FileManager.default.attributesOfItem(atPath: url.path)[.size] as? NSNumber
+                        guard let size, size.intValue <= LocalGameFileInstaller.maxPackageBytes else {
+                            throw LocalGameFileError("File gói vượt 48 MB hoặc không đọc được kích thước")
+                        }
+                        let data = try Data(contentsOf: url)
+                        return try LocalGameFileInstaller(documents: documents, backups: backups, bundleIDs: ids).install(data)
+                    }.value
+                    for path in paths { log("local: đã ghi và kiểm tra \(target.name)/Documents/\(path)") }
+                    let text = "Đã nhập \(paths.count) file cho \(target.name); đã giữ backup bản gốc"
+                    if game == target { statusText = text; writeOK = true }
+                    toast(text)
+                } catch {
+                    log("local: \(error.localizedDescription)")
+                    if game == target { statusText = error.localizedDescription; writeOK = false }
+                    toast(error.localizedDescription)
+                }
+            }
+        } catch { toast(error.localizedDescription); log("local: \(error.localizedDescription)") }
+    }
+
+    public func restoreLocalGameFiles() {
+        guard !busy else { return }
+        let target = game
+        do {
+            let (documents, backups) = try localFilesLocation(for: target)
+            let ids = target.bundleIDs
+            busy = true
+            statusText = "Đang khôi phục file cục bộ…"
+            Task {
+                defer { busy = false }
+                do {
+                    let paths = try await Task.detached(priority: .userInitiated) {
+                        try LocalGameFileInstaller(documents: documents, backups: backups, bundleIDs: ids).restore()
+                    }.value
+                    let text = "Đã khôi phục \(paths.count) file cho \(target.name)"
+                    for path in paths { log("local: đã khôi phục Documents/\(path)") }
+                    if game == target { statusText = text; writeOK = true }
+                    toast(text)
+                } catch {
+                    log("local: \(error.localizedDescription)")
+                    if game == target { statusText = error.localizedDescription; writeOK = false }
+                    toast(error.localizedDescription)
+                }
+            }
+        } catch { toast(error.localizedDescription); log("local: \(error.localizedDescription)") }
+    }
+}

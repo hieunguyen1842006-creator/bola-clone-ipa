@@ -1,0 +1,15 @@
+jit = rawget(_G, "jit")
+loadstring = rawget(_G, "loadstring")
+unpack = rawget(_G, "unpack") or table.unpack
+USE_FLAT_DATA_TABLE = true
+USE_FLAT_DATA_TABLE_PAIRS_META = true
+LuaDebugTool = nil
+debugger_conditionStr = nil
+INIT_LOADED_MODULES = nil
+lua_extension = nil
+luapanda_chook = nil
+cur_node = nil
+ICALL = nil
+RPCALL = nil
+SCOPED_MODULES = nil
+target = nil

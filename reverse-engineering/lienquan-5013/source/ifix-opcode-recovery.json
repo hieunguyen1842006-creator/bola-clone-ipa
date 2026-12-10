@@ -1,0 +1,11 @@
+{
+  "shuffle_seed": 990,
+  "upstream_enum_entries": 181,
+  "anchor_matches": 63,
+  "legacy_corrections": {
+    "103": "Nop, previously GetTypeFromHandle",
+    "156": "Ldelem_U4, previously Ldelem_I4"
+  },
+  "decoded_instruction_count": 10750,
+  "call_token_errors": []
+}
