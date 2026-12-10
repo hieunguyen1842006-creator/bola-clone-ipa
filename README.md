@@ -1,8 +1,7 @@
 # BolaClone
 
-Bản dựng lại UI/logic của app BolaMinhDuc (menu IFix cho Free Fire), **không kèm**
-kernel exploit hay sandbox escape. Phần ghi container dùng đường hợp lệ
-(jailbreak / app group / primitive tự cắm).
+Bản dựng lại UI/logic của app BolaMinhDuc (menu IFix cho Free Fire).
+Theo tác giả, phần kernel trong dự án do tác giả tự phát triển độc lập.
 
 ## Test phần logic (Linux/WSL — đã chạy 86/86)
 
@@ -66,7 +65,8 @@ App không có quyền đọc/ghi container của Free Fire (sandbox). Ba cách:
    `BolaClone.entitlements` xin `platform-application`,
    `AppDataContainers`, `no-sandbox`.
 3. **Cắm primitive** — implement `KernelPrimitive` (xem
-   `Sources/Core/KernelPrimitive.swift`); clone không kèm exploit.
+   `Sources/Core/KernelPrimitive.swift`). Theo tác giả, phần kernel trong dự án
+   do tác giả tự phát triển độc lập.
 
 ## Cấu trúc
 
