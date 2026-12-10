@@ -1,0 +1,23 @@
+name: Bola Local File Import Core
+on:
+  push:
+    branches: [build/local-file-import-20261210]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  core:
+    runs-on: macos-15
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build Foundation core
+        run: swift build --jobs 2
+      - name: Test local file import and rollback
+        run: |
+          set -o pipefail
+          bash tools/test_local_game_files.sh | tee local-file-checks.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: local-file-import-checks
+          path: local-file-checks.txt
