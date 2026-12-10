@@ -1,4 +1,5 @@
 import SwiftUI
+import UniformTypeIdentifiers
 
 /// SettingsView — cài đặt (bản gốc: SettingsView với header, rowsCard, row)
 /// Gồm: ngôn ngữ, xoá cache, console log ("tserver terminal"), thông tin app, gỡ patch.
@@ -6,6 +7,7 @@ public struct SettingsView: View {
 
     @ObservedObject var model: AppModel
     @Environment(\.dismiss) private var dismiss
+    @State private var importingLocalFiles = false
 
     public init(model: AppModel) { self.model = model }
 
@@ -28,6 +30,14 @@ public struct SettingsView: View {
                 ToolbarItem(placement: .topBarTrailing) {
                     Button("Xong") { dismiss() }.foregroundStyle(Theme.accent)
                 }
+            }
+        }
+        .fileImporter(isPresented: $importingLocalFiles, allowedContentTypes: [.json], allowsMultipleSelection: false) { result in
+            switch result {
+            case .success(let urls):
+                if let url = urls.first { model.importLocalGameFiles(from: url) }
+            case .failure(let error):
+                model.showToast(error.localizedDescription)
             }
         }
     }
@@ -57,6 +67,16 @@ public struct SettingsView: View {
             row("Un-inject — gỡ patch khỏi game", value: model.patchInstalled ? "Đã cài đặt" : "Chưa có gì để gỡ.") {
                 model.removePatch()
             }
+            divider
+            row("Nhập gói file cục bộ", value: "Game: \(model.game.name) • dùng đúng đường dẫn trong gói") {
+                importingLocalFiles = true
+            }
+            .disabled(model.busy)
+            divider
+            row("Khôi phục gói file cục bộ", value: "Trả lại các file gốc đã backup") {
+                model.restoreLocalGameFiles()
+            }
+            .disabled(model.busy)
             divider
             row("Xuất file patch (thủ công)", value: "Cho Filza / không cần quyền container") {
                 model.exportPatchFiles()

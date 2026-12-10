@@ -26,6 +26,7 @@ let package = Package(
                 "Core/Lease.swift",
                 "Core/LicenseClient.swift",
                 "Core/ContainerAccess.swift",
+                "Core/LocalGameFiles.swift",
                 "Core/KernelPrimitive.swift",
                 "Core/ExploitCoordinator.swift",
                 "Core/PatchDeployer.swift",
