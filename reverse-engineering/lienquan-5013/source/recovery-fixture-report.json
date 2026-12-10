@@ -1,0 +1,104 @@
+{
+  "checks": "generator next/return, yield* delegation, for-of destructuring/elision, continue/break/early return, optional receiver calls, typeof tests",
+  "original_result": [
+    {
+      "value": 10,
+      "done": false
+    },
+    {
+      "value": 6,
+      "done": false
+    },
+    {
+      "value": 44,
+      "done": true
+    },
+    {
+      "value": 1,
+      "done": false
+    },
+    {
+      "value": 2,
+      "done": false
+    },
+    {
+      "value": 3,
+      "done": true
+    },
+    {
+      "value": 77,
+      "done": true
+    },
+    [
+      "b2",
+      "c3"
+    ],
+    9,
+    null,
+    null,
+    12,
+    [
+      true,
+      false
+    ],
+    [
+      false,
+      true
+    ],
+    [
+      false,
+      false
+    ]
+  ],
+  "decompiled_result": [
+    {
+      "value": 10,
+      "done": false
+    },
+    {
+      "value": 6,
+      "done": false
+    },
+    {
+      "value": 44,
+      "done": true
+    },
+    {
+      "value": 1,
+      "done": false
+    },
+    {
+      "value": 2,
+      "done": false
+    },
+    {
+      "value": 3,
+      "done": true
+    },
+    {
+      "value": 77,
+      "done": true
+    },
+    [
+      "b2",
+      "c3"
+    ],
+    9,
+    null,
+    null,
+    12,
+    [
+      true,
+      false
+    ],
+    [
+      false,
+      true
+    ],
+    [
+      false,
+      false
+    ]
+  ],
+  "equal": true
+}

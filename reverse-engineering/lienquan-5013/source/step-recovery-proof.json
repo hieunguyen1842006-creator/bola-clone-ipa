@@ -1,0 +1,16 @@
+{
+  "source": "tslib@2.6.0 function step",
+  "reference_source_sha256": "d73ce382ea7c671f91e0f1906548f69f56d2e5c14fd59491a52d03bd0b4174ce",
+  "helper_body_sha256": "c6320ff7b2f94c0701844085250e43e55805e0e19fe81e200a1171980259dc0a",
+  "instructions": 360,
+  "normalized_function_bytes": 678,
+  "atom_operands": 35,
+  "actual_debug_lines": [
+    580,
+    1655
+  ],
+  "all_non_atom_bytes_equal": true,
+  "all_atom_names_equal": true,
+  "binding_names_equal": true,
+  "original_source_formatting_claimed": false
+}

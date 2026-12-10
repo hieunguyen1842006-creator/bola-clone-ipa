@@ -1,0 +1,87 @@
+{
+  "filename": "LIEN-QUAN-recovered-v5.zip",
+  "bytes": 8276713,
+  "sha256": "8421e8029a906a8b6bd6b058764c772eb433009166536a7ff45a2aa048715859",
+  "parts": [
+    {
+      "path": "archive.parts/part-000.bin",
+      "bytes": 524286,
+      "sha256": "d07d10d5b4c07cd4150f0797ae06480e2efc783a8b0abefee01132643b058213"
+    },
+    {
+      "path": "archive.parts/part-001.bin",
+      "bytes": 524286,
+      "sha256": "fcc59f6d7c6fc4a291adc96f75cd48f5a056c81b32bdc23325b9494ce235e60a"
+    },
+    {
+      "path": "archive.parts/part-002.bin",
+      "bytes": 524286,
+      "sha256": "171090bce64006ff06dde11fcfc6af9f4db98c3756930b0a2cefb80cdd3d5ec0"
+    },
+    {
+      "path": "archive.parts/part-003.bin",
+      "bytes": 524286,
+      "sha256": "36b8e9a7bc3bc19c921123593b3c60f220a7f44f97bcdebf91f8f708dcbf8285"
+    },
+    {
+      "path": "archive.parts/part-004.bin",
+      "bytes": 524286,
+      "sha256": "469caa27f11cb85a3544a71e794657195f302b67d3fdd6f8f50ab6ac7dfbfe9d"
+    },
+    {
+      "path": "archive.parts/part-005.bin",
+      "bytes": 524286,
+      "sha256": "c354525d3658ffc7dc5309b3bc2a05b236a3b14d1018570a5c481a0a658c823a"
+    },
+    {
+      "path": "archive.parts/part-006.bin",
+      "bytes": 524286,
+      "sha256": "572c61272c771fce5e5e1fd3c53893dae5cea99cc6d8d6b4bf53127ad7391657"
+    },
+    {
+      "path": "archive.parts/part-007.bin",
+      "bytes": 524286,
+      "sha256": "a1077f8e761210247c6054a3f57f573956483af1fda2edd70398fcc095d592fb"
+    },
+    {
+      "path": "archive.parts/part-008.bin",
+      "bytes": 524286,
+      "sha256": "0f5bbfa2b2cdc9faaee421b65cb81cb7693912bd245855b1b4e1bec3710ba5ae"
+    },
+    {
+      "path": "archive.parts/part-009.bin",
+      "bytes": 524286,
+      "sha256": "c180afb5e44d1587f7adafd424224ac31150517fbc3c6f9cde5fbf33545bd547"
+    },
+    {
+      "path": "archive.parts/part-010.bin",
+      "bytes": 524286,
+      "sha256": "0668e3c13908798f8db7e5d2910e4b0487a4b60b39951d78552fb92f84d0c72f"
+    },
+    {
+      "path": "archive.parts/part-011.bin",
+      "bytes": 524286,
+      "sha256": "8d05c5f56e1618d3894afdc18bfc9a87b9c89914ceea6daa0c1f76c00bf766e5"
+    },
+    {
+      "path": "archive.parts/part-012.bin",
+      "bytes": 524286,
+      "sha256": "ddabf79c174a5a9029edcba42c609fd05c8a71a43a400204b48b9f0545b15917"
+    },
+    {
+      "path": "archive.parts/part-013.bin",
+      "bytes": 524286,
+      "sha256": "1da2f04cda82798b5150ab6c34aed77acc4f046327484f131f323c17ef08acbd"
+    },
+    {
+      "path": "archive.parts/part-014.bin",
+      "bytes": 524286,
+      "sha256": "b7f0d1834645a59684a1bc767c5fe9e0d76a0de108b3544d1bbbed1905517a02"
+    },
+    {
+      "path": "archive.parts/part-015.bin",
+      "bytes": 412423,
+      "sha256": "98e7bec3c8b5c9a032b131acca6ce604fed24d41a2b46458a75264eca6e1a6d2"
+    }
+  ]
+}

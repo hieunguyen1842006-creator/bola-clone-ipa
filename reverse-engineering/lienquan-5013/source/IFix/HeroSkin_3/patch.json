@@ -1,0 +1,254 @@
+{
+  "magic": {
+    "bytes_hex": "d0db2c0e465fd41f"
+  },
+  "bridge": "IFix.ILFixInterfaceBridge, ResCore.Runtime, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+  "types": [
+    "IFix.ILFixInterfaceBridge, ResCore.Runtime, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+    "ResCore.DLC.DLCItem, ResCore.Runtime, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+    "System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+    "System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+    "ResCore.DLC.DLCDownloaderMgrImp, ResCore.Runtime, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+    "System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+    "System.Collections.Generic.Dictionary`2[[System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.UInt64, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+    "System.UInt64&, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+    "System.UInt64, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+    "System.Collections.Generic.HashSet`1[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]], System.Core, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+    "System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+    "ResCore.DLC.DLCFileDownloadSession, ResCore.Runtime, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "nextAlloc": 1,
+  "blocks": [
+    {
+      "instrs": [
+        146,
+        131075,
+        143,
+        0,
+        7,
+        0,
+        36,
+        0,
+        164,
+        1,
+        167,
+        0,
+        122,
+        65536,
+        36,
+        1,
+        164,
+        0,
+        167,
+        1,
+        127,
+        3,
+        143,
+        0,
+        173,
+        1,
+        164,
+        0,
+        167,
+        2,
+        72,
+        1,
+        13,
+        0,
+        122,
+        196609,
+        134,
+        8,
+        164,
+        0,
+        164,
+        1,
+        72,
+        0,
+        122,
+        196610,
+        143,
+        0,
+        166,
+        0,
+        173,
+        1,
+        164,
+        0,
+        167,
+        3,
+        127,
+        9,
+        164,
+        0,
+        167,
+        4,
+        164,
+        1,
+        167,
+        0,
+        122,
+        131075,
+        134,
+        3,
+        143,
+        1,
+        173,
+        1,
+        164,
+        0,
+        167,
+        1,
+        164,
+        1,
+        167,
+        0,
+        122,
+        131076,
+        143,
+        0,
+        166,
+        0,
+        173,
+        1
+      ],
+      "handlers": []
+    }
+  ],
+  "methods": [
+    {
+      "isGeneric": false,
+      "declType": 3,
+      "name": "GetHashCode",
+      "typeArgs": [],
+      "params": []
+    },
+    {
+      "isGeneric": false,
+      "declType": 6,
+      "name": "TryGetValue",
+      "typeArgs": [],
+      "params": [
+        {
+          "isName": false,
+          "id": 2,
+          "name": ""
+        },
+        {
+          "isName": false,
+          "id": 7,
+          "name": ""
+        }
+      ]
+    },
+    {
+      "isGeneric": false,
+      "declType": 4,
+      "name": "IsDLCItemNeedDownload",
+      "typeArgs": [],
+      "params": [
+        {
+          "isName": false,
+          "id": 1,
+          "name": ""
+        },
+        {
+          "isName": false,
+          "id": 8,
+          "name": ""
+        }
+      ]
+    },
+    {
+      "isGeneric": false,
+      "declType": 9,
+      "name": "Contains",
+      "typeArgs": [],
+      "params": [
+        {
+          "isName": false,
+          "id": 10,
+          "name": ""
+        }
+      ]
+    },
+    {
+      "isGeneric": false,
+      "declType": 11,
+      "name": "IsFileExistInServer",
+      "typeArgs": [],
+      "params": [
+        {
+          "isName": false,
+          "id": 10,
+          "name": ""
+        }
+      ]
+    }
+  ],
+  "strings": [],
+  "fields": [
+    {
+      "isNew": false,
+      "declType": 1,
+      "name": "ResPath",
+      "ftype": -1,
+      "ctor": -1
+    },
+    {
+      "isNew": false,
+      "declType": 4,
+      "name": "_DLCdownloadSession",
+      "ftype": -1,
+      "ctor": -1
+    },
+    {
+      "isNew": false,
+      "declType": 4,
+      "name": "_downloadedFiles",
+      "ftype": -1,
+      "ctor": -1
+    },
+    {
+      "isNew": false,
+      "declType": 4,
+      "name": "optimizeRecordResCrc",
+      "ftype": -1,
+      "ctor": -1
+    },
+    {
+      "isNew": false,
+      "declType": 4,
+      "name": "_delayCRCCheckPath",
+      "ftype": -1,
+      "ctor": -1
+    }
+  ],
+  "fsvm": [],
+  "anon": [],
+  "wrapper": "IFix.WrappersManagerImpl, ResCore.Runtime, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+  "idmap": ", ResCore.Runtime, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+  "pad": 0,
+  "interpret": [
+    {
+      "method": {
+        "isGeneric": false,
+        "declType": 4,
+        "name": "IsDLCItemDownloadedWithoutSideEffect",
+        "typeArgs": [],
+        "params": [
+          {
+            "isName": false,
+            "id": 1,
+            "name": ""
+          }
+        ]
+      },
+      "vm": 0
+    }
+  ],
+  "newClasses": [],
+  "trailer": {
+    "bytes_hex": ""
+  }
+}

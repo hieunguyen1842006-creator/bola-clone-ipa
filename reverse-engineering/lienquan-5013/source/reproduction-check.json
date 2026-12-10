@@ -1,0 +1,11 @@
+{
+  "archive_source_build_pass": true,
+  "all_199_decoded_hashes_reproduced": true,
+  "all_169_js_candidate_bytes_reproduced": true,
+  "zero_stack_underflow_events": true,
+  "zero_unknown_opcode_events": true,
+  "all_169_syntax_pass": true,
+  "tdr_header_215_static_asserts_pass": true,
+  "reference_helper_and_behavior_fixtures_reproduced": true,
+  "target_game_runtime_verified": false
+}

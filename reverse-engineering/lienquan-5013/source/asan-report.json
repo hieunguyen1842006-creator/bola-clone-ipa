@@ -1,0 +1,847 @@
+[
+  {
+    "file": "QuickJS/JS/GameScripts/Common/EventId.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/Common/UIEventId.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameInit.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameState/BaseState.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameState/GameStateCtrl.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameState/LobbyState.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameState/LoginState.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/Activity/Syatem/ActivitySystem.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/Activity/System/ActivitySystem.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/Dimension/Closet/DimensionBattlePreviewFormLogic.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/Dimension/Closet/DimensionBattlePreviewFormView.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/Dimension/Closet/DimensionClosetFormLogic.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/Dimension/Closet/DimensionClosetFormView.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/Dimension/CreateRole/DimensionCreateRoleBaseFormLogic.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/Dimension/CreateRole/DimensionCreateRoleBaseFormView.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/Dimension/CreateRole/DimensionCreateRoleFormLogic.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/Dimension/CreateRole/DimensionCreateRoleFormView.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/Dimension/CreateRole/DimensionCreateRoleLowFormLogic.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/Dimension/CreateRole/DimensionCreateRoleLowFormView.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/Dimension/CreateRole/DimensionCreateRoleVideoPartLogic.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/Dimension/CreateRole/DimensionCreateRoleVideoPartView.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/Dimension/DimensionLogic.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/Dimension/DimensionModel.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/Dimension/DimensionSystem.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/Dimension/Guide/DimensionBannerFormLogic.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/Dimension/Guide/DimensionBannerFormView.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/Dimension/SwitchGender/DimensionSwitchGenderBaseFormLogic.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/Dimension/SwitchGender/DimensionSwitchGenderBaseFormView.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/Dimension/SwitchGender/DimensionSwitchGenderConfirmFormLogic.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/Dimension/SwitchGender/DimensionSwitchGenderConfirmFormView.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/Dimension/SwitchGender/DimensionSwitchGenderFormLogic.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/Dimension/SwitchGender/DimensionSwitchGenderFormView.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/Dimension/SwitchGender/DimensionSwitchGenderLowFormLogic.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/Dimension/SwitchGender/DimensionSwitchGenderLowFormView.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/HeroSelectTransition/HeroSelectTransitionBusinessLogic.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/HeroSelectTransition/HeroSelectTransitionLogic.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/HeroSelectTransition/HeroSelectTransitionView.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/HonorRoad/CHonorRoadUtil.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/HonorRoad/Logic/CHonorRoadBusinessLogic.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/HonorRoad/Logic/CHonorRoadFormLogic.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/HonorRoad/Logic/CHonorRoadGradeInfoFormLogic.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/HonorRoad/Logic/CHonorRoadPartLogic.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/HonorRoad/Logic/CHonorRoadSettlementTipPartLogic.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/HonorRoad/Logic/CHonorRoadSystemOpenFormLogic.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/HonorRoad/Logic/CLegalSymbolMgrFormLogic.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/HonorRoad/Logic/CProfileGradeInfoMsgBoxFormLogic.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/HonorRoad/Logic/CSymbolManagerFormLogic.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/HonorRoad/View/CHonorRoadFormView.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/HonorRoad/View/CHonorRoadGradeInfoFormView.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/HonorRoad/View/CHonorRoadPartView.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/HonorRoad/View/CHonorRoadPreviewPartView.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/HonorRoad/View/CHonorRoadRankEntry.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/HonorRoad/View/CHonorRoadSettlementTipPartView.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/HonorRoad/View/CHonorRoadSystemOpenFormView.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/HonorRoad/View/CLegalSymbolMgrFormView.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/HonorRoad/View/CProfileGradeInfoMsgBoxFormView.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/HonorRoad/View/CSymbolManagerFormView.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/LingBao/Business/CLingBaoBeforeLobbyBusinessLogic.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/LingBao/Business/CLingBaoHomeFormBusinessLogic.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/LingBao/Business/CLingBaoNewbieBussinessLogic.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/LingBao/Business/CLingBaoNewbieEntranceBussinessLogic.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/LingBao/Business/CLingBaoWardrobeBussinessLogic.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/LingBao/Business/CLingBaoWardrobeDetailInfoBusinessLogic.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/LingBao/Business/CLingBaoWardrobeDisplayTipBusinessLogic.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/LingBao/Logic/CLingBaoCatchphraseFormLogic.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/LingBao/Logic/CLingBaoDispalyLogic.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/LingBao/Logic/CLingBaoHomeFormLogic.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/LingBao/Logic/CLingBaoNewbieEntranceFormLogic.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/LingBao/Logic/CLingBaoNewbieFormLogic.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/LingBao/Logic/CLingBaoPrivacySettingFormLogic.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/LingBao/Logic/CLingBaoSuitFeatureFormLogic.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/LingBao/Logic/CLingBaoWardrobeDetailInfoFormLogic.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/LingBao/Logic/CLingBaoWardrobeFormLogic.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/LingBao/Logic/ClingBaoWardrobeDisplayTipFormLogic.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/LingBao/Part/PartLogic/CLingBaoNewbieEntrancePartLogic.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/LingBao/Part/PartLogic/CLingbaoNoteDotPartLogic.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/LingBao/Part/PartView/CLingBaoNewbieEntrancePartView.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/LingBao/Part/PartView/CLingbaoNoteDotPartView.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/LingBao/System/CLingBaoSystem.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/LingBao/Test/CTestLogic.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/LingBao/Test/CTestView.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/LingBao/View/CLingBaoCatchphraseFormView.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/LingBao/View/CLingBaoDispalyView.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/LingBao/View/CLingBaoHomeFormView.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/LingBao/View/CLingBaoNewbieEntranceFormView.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/LingBao/View/CLingBaoNewbieFormView.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/LingBao/View/CLingBaoPrivacySettingFormView.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/LingBao/View/CLingBaoSuitFeatureFormView.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/LingBao/View/CLingBaoWardrobeDetailInfoFormView.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/LingBao/View/CLingBaoWardrobeDisplayTipFormView.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/LingBao/View/CLingBaoWardrobeFormView.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/LiveEventVideo/CLiveEventVideoBusinessLogic.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/LiveEventVideo/CLiveEventVideoFormLogic.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/LiveEventVideo/CLiveEventVideoFormView.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/LobbyBackdrop/LobbyBackdropBusinessLogic.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/LobbyBackdrop/LobbyBackdropConfig.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/LobbyBackdrop/LobbyBackdropFormLogic.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/LobbyBackdrop/LobbyBackdropFormView.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/LobbyBackdrop/LobbyBackdropLogic.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/LobbyBackdrop/LobbyBackdropVariantResolver.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/RandomTalent/Business/CRandomTalentBusinessLogic.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/RandomTalent/Logic/CBuyTalentFormLogic.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/RandomTalent/Logic/CRandomTalentFormLogic.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/RandomTalent/Logic/CRandomTalentResourceGetWayFormLogic.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/RandomTalent/Part/Logic/CRandomTalentAlbumPartLogic.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/RandomTalent/Part/View/CRandomTalentAlbumPartView.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/RandomTalent/System/RandomTalentSystem.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/RandomTalent/View/CBuyTalentFormView.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/RandomTalent/View/CRandomTalentFormView.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/RandomTalent/View/CRandomTalentResourceGetWayFormView.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/RandomTalent/View/CRandomTalentResourceGetWayListItemView.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/SettlementComplaintByVoice/SettlementComplaintByVoiceBusinessLogic.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/SettlementComplaintByVoice/SettlementComplaintByVoiceCellView.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/SettlementComplaintByVoice/SettlementComplaintByVoiceLogic.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/SettlementComplaintByVoice/SettlementComplaintByVoiceView.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/SettlementComplaintByVoice/SettlementComplaintPunishItemView.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/SettlementLuckyDraw/SettlementLuckyDrawBusinessLogic.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/SettlementLuckyDraw/SettlementLuckyDrawLogic.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/SettlementLuckyDraw/SettlementLuckyDrawView.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/SuperSaturday/Logic/CSuperSaturdayActivityInfoFormLogic.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/SuperSaturday/Logic/CSuperSaturdayBusinessLogic.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/SuperSaturday/Logic/CSuperSaturdayFirstWinLogic.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/SuperSaturday/Logic/CSuperSaturdayFormLogic.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/SuperSaturday/Logic/CSuperSaturdayFreeResPartLogic.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/SuperSaturday/Logic/CSuperSaturdayHomePagePartLogic.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/SuperSaturday/Logic/CSuperSaturdayInfoLogic.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/SuperSaturday/Logic/CSuperSaturdayJumpActivityPartLogic.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/SuperSaturday/Logic/CSuperSaturdayLobbyNoticeLogic.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/SuperSaturday/Logic/CSuperSaturdayPreviewBonusPartLogic.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/SuperSaturday/View/CSuperSaturdayActivityInfoFormView.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/SuperSaturday/View/CSuperSaturdayFirstWinView.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/SuperSaturday/View/CSuperSaturdayFormView.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/SuperSaturday/View/CSuperSaturdayFreeResPartView.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/SuperSaturday/View/CSuperSaturdayHomePageElementView.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/SuperSaturday/View/CSuperSaturdayHomePagePartView.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/SuperSaturday/View/CSuperSaturdayHomePagePreviewBounsElementView.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/SuperSaturday/View/CSuperSaturdayInfoView.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/SuperSaturday/View/CSuperSaturdayJumpActivityPartView.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/SuperSaturday/View/CSuperSaturdayLobbyNoticeView.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/GameSystem/SuperSaturday/View/CSuperSaturdayPreviewBonusPartView.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/Util/CheatCommand/CheatCommand.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/Util/CheatCommand/CheatCommandUtils.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/Util/CheatCommand/CheatCommand_Dimension.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/Util/CheatCommand/sourcemapper.js.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/Util/MultiTouchRecognizer.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/Util/NetworkModule.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/Util/Util.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/Util/cachableBinder.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/GameScripts/Util/utility.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/Kernel/KernelLogic.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/Kernel/Tdr/TdrDataCfg.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/Kernel/Tdr/TdrProtoCfg.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/Kernel/TdrTest.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/Kernel/debug.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/Kernel/init.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/Kernel/jsinterface.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/Kernel/lazy_api.js.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/Kernel/lazy_api_preload.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/Kernel/puerts_ext.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/Kernel/shortcuts_all.js.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/Kernel/shortcuts_lazy.js.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/Kernel/shortcuts_utils.js.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/Main.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/MainApp.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/Manager/CUITsPartLogicManager.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/Manager/TsHotfixHelper.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/Manager/TsHotfixMgr.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/Plugins/BqLog.mjs.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  },
+  {
+    "file": "QuickJS/JS/gameframework.js.qjbc",
+    "exit": 0,
+    "diagnostics": ""
+  }
+]

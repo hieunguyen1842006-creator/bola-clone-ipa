@@ -1,0 +1,15 @@
+{
+  "all_10_union_selectors_match_js_config": true,
+  "message_ids": {
+    "AliceRecommendBuyRsp": 7401,
+    "AliceRecommendBuyReq": 7400,
+    "AcntHeroWinRateReq": 1839,
+    "AcntHeroWinRateRsp": 1840,
+    "LingBaoChgNameReq": 22561,
+    "LingBaoChgNameRsp": 22562,
+    "CreateDimensionMapRoleReq": 22920,
+    "CreateDimensionMapRoleRsp": 22921,
+    "DimensionChgGenderReq": 22902,
+    "DimensionChgGenderRsp": 22903
+  }
+}

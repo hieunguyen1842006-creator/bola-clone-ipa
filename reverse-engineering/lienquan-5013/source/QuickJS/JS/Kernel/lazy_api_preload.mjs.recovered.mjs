@@ -1,0 +1,137 @@
+/* ===== Module: <prebuilt-mod> ===== */
+import { bqlog } from "../Plugins/BqLog.mjs";
+
+if (this) {
+  var _default_ = function* () {
+    if (undefined === undefined) {
+      const CS = undefined.CSharp;
+    } else {
+    }
+    if (undefined === undefined) {
+      const addAPI = undefined.AddAPI;
+    } else {
+    }
+    const profiler = CS.BaseScripts.Plugins.Performance.ProfilerUtility;
+    global.puerts.LazyAPI.config.LAZY_API_PROFILE_TIMER = 0;
+    addAPI(CSharp.UnityEngine.Application, "dataPath", true);
+    addAPI(CSharp.UnityEngine.Application, "platform", true);
+    addAPI(CSharp.Assets.Scripts.GameSystem.JSInterface, "ImportSync", true);
+    addAPI(CSharp.Assets.Scripts.GameSystem.JSInterface, "Init", true);
+    addAPI(CSharp.PuertsExt.CPuertsOnTheFlyLoader, "StartWatch", false);
+    addAPI(CSharp.SGameRenderQuality, "Count", true);
+    addAPI(CSharp.Assets.Scripts.GameLogic.LobbyLogic, "instance", true);
+    addAPI(CSharp.Assets.Scripts.GameLogic.LobbyLogic, "IsLogin", false);
+    addAPI(CSharp.Assets.Scripts.GameSystem.CUITsPartLogic, "isHaveLogic", true);
+    addAPI(CSharp.Assets.Scripts.GameSystem.CUITsPartLogic, "StartTSPartLogicFun", true);
+    addAPI(CSharp.Assets.Scripts.GameSystem.CUITsPartLogic, "StoptTSPartLogicFun", true);
+    addAPI(CSharp.Assets.Scripts.GameSystem.CUITsPartLogic, "CallTsPartLogicFun", true);
+    addAPI(CSharp.Assets.Scripts.BusinessComponent.CUITsComponent, "CallTsViewFun", true);
+    addAPI(CSharp.Assets.Scripts.BusinessComponent.CUITsComponent, "DeleteTsViewFun", true);
+    addAPI(CSharp.Assets.Scripts.BusinessComponent.CUITsComponent, "CreateTsViewFun", true);
+    addAPI(CSharp.EventID, "TASK_UPDATED_PROCESS_END", true);
+    addAPI(CSharp.EventID, "Friend_Send_Coin_Done", true);
+    addAPI(CSharp.EventID, "INTIMACY_VALUEUP", true);
+    addAPI(CSharp.EventID, "MAIL_MSG_CENTER_CHANGE", true);
+    addAPI(CSharp.EventID, "MAIL_REQ_MAIL_LIST", true);
+    addAPI(CSharp.EventID, "MAIL_SYSTEM_CLEAR", true);
+    addAPI(CSharp.EventID, "MAIL_OPEN_AWARD_JUMPBOX", true);
+    addAPI(CSharp.EventID, "MAIL_UPDATE_UNREAD_MAIL_STATE", true);
+    addAPI(CSharp.EventID, "MAIL_MSG_VIEW_UPDATE", true);
+    addAPI(CSharp.EventID, "RegisterPlayVideo", true);
+    addAPI(CSharp.EventID, "DIMENSION_UNLOAD_MAP", true);
+    addAPI(CSharp.EventID, "ALLESPORTS_GET_GPS_RESULT", true);
+    addAPI(CSharp.EventID, "SeasonTask_ReceiveLevelAward", true);
+    addAPI(CSharp.EventID, "SELECT_EFFECT_REQ_WEAR", true);
+    addAPI(CSharp.EventID, "POPWINDOW_ALLSHOW", true);
+    addAPI(CSharp.EventID, "APK_DOWNLOADER_LOGINLOADING_FINISH", true);
+    addAPI(CSharp.EventID, "OnDatabinNtfComplete_ForTs", true);
+    addAPI(CSharp.EventID, "MATCHING_TEAM_MASTER_CHANGE", true);
+    addAPI(CSharp.EventID, "MATCHING_TEAM_NUM_CHANGE", true);
+    addAPI(CSharp.EventID, "WechatChannel_AutoAuth_Rsp", true);
+    addAPI(CSharp.EventID, "WechatChannel_Auth_Rsp", true);
+    addAPI(CSharp.EventID, "WechatChannel_AuthAndBind_Rsp", true);
+    addAPI(CSharp.EventID, "WechatChannel_CheckBindStatus_Rsp", true);
+    addAPI(CSharp.EventID, "WechatChannel_GetAcntInfo_Rsp", true);
+    addAPI(CSharp.EventID, "WechatChannel_GetVideoInfo_Rsp", true);
+    addAPI(CSharp.EventID, "WechatChannel_GetVideoPageInfo_Rsp", true);
+    addAPI(CSharp.EventID, "WechatChannel_Unbind_Rsp", true);
+    addAPI(CSharp.EventID, "WechatChannel_SetAuthCode_Rsp", true);
+    addAPI(CSharp.EventID, "WechatChannel_AuthExpired", true);
+    addAPI(CSharp.EventID, "Rank10v10_OpenMainEntry", true);
+    addAPI(CSharp.EventID, "Rank10v10_TryOpenSeasonInitOrInheritForm", true);
+    addAPI(CSharp.EventID, "SETTLEMENT_BACKTO_ROOM", true);
+    addAPI(CSharp.EventID, "SETTLEMENT_BACKTO_LOBBY", true);
+    addAPI(CSharp.EventID, "Questionnaire_FeedbackConsole_Ntf", true);
+    addAPI(CSharp.EventID, "CheatCommandInitializer_NtfTS", true);
+    addAPI(CSharp.EventID, "OnMailAccessActive", true);
+    addAPI(CSharp.EventID, "MAIL_UNREAD_NUM_UPDATE", true);
+    addAPI(CSharp.EventID, "Hero_HallHighlight_Server_NTF", true);
+    addAPI(CSharp.EventID, "SeasonTask_DataUpdated", true);
+    addAPI(CSharp.EventRouter, "GetInstance", true);
+    addAPI(CSharp.EventRouter, "AddEventHandler", false);
+    addAPI(CSharp.EventRouter, "BroadCastEvent", false);
+    addAPI(CSharp.Assets.Scripts.GameSystem.PuertsDataHandler, "RegisterPuertsDataNames", true);
+    addAPI(CSharp.Assets.Scripts.GameSystem.PuertsDataHandler, "RegisterPuertsRecvHandler", true);
+    addAPI(CSharp.Assets.Scripts.GameSystem.PuertsDataHandler, "dataFindByKey", true);
+    addAPI(CSharp.Assets.Scripts.GameSystem.PuertsMsgHandler, "RegisterPuertsProtoIds", true);
+    addAPI(CSharp.Assets.Scripts.GameSystem.PuertsMsgHandler, "RegisterPuertsRecvHandler", true);
+    addAPI(CSharp.System.Type, "GetNestedType", false);
+    addAPI(CSharp.Assets.Scripts.UI.CUIManager, "GetInstance", true);
+    addAPI(CSharp.Assets.Scripts.GameSystem.CLobbySystem, "LOBBY_FORM_PATH", true);
+    addAPI(CSharp.Assets.Scripts.Framework.GameFramework, "instance", true);
+    addAPI(CSharp.ListViewBase, "Count", false);
+    addAPI(CSharp.CTextManager, "GetInstance", true);
+    addAPI(CSharp.CTextManager, "GetText", false);
+    addAPI(CSharp.Assets.Scripts.Framework.GameStateCtrl, "GetInstance", true);
+    addAPI(CSharp.Assets.Scripts.Framework.GameStateCtrl, "currentStateName", false);
+    addAPI(CSharp.ResData.ResHeroSkin, "bIsSkinPart", false);
+    addAPI(CSharp.ResData.ResHeroSkin, "dwHeroID", false);
+    addAPI(CSharp.ResData.ResHeroSkin, "dwSkinID", false);
+    addAPI(CSharp.ResData.ResHeroSkin, "szSkinName", false);
+    addAPI(CSharp.ResData.ResHeroCfgInfo, "dwCfgID", false);
+    addAPI(CSharp.ResData.ResHeroCfgInfo, "szNamePinYin", false);
+    addAPI(CSharp.ResData.ResHeroCfgInfo, "szName", false);
+    addAPI(CSharp.Utility, "IsNullOrEmpty", true);
+    addAPI(CSharp.Utility, "IsBetweenBeginAndEndCfgTime", true);
+    addAPI(CSharp.Utility, "UTF8Convert", true);
+    addAPI(CSharp.Utility, "GetUTF8ConvertBytes", true);
+    addAPI(CSharp.Utility, "CheckMask", true);
+    addAPI(CSharp.Utility, "ToUtcTime2Local", true);
+    addAPI(CSharp.Assets.Scripts.GameSystem.CUICommonSystem, "GetNetWorkType", true);
+    addAPI(CSharp.ApolloHelper, "GetInstance", true);
+    addAPI(CSharp.ApolloHelper, "GetOpenID", false);
+    addAPI(CSharp.ResCore.CFileManager, "GetMd5", true);
+    addAPI(CSharp.Assets.Scripts.GameSystem.CLadderSystem, "GetInstance", true);
+    addAPI(CSharp.Assets.Scripts.GameSystem.CLadderSystem, "IsLevelOk", false);
+    addAPI(CSharp.Assets.Scripts.GameSystem.CRoleInfoManager, "instance", true);
+    addAPI(CSharp.Assets.Scripts.GameSystem.CRoleInfoManager, "GetInstance", true);
+    addAPI(CSharp.Assets.Scripts.GameSystem.CRoleInfoManager, "GetMasterRoleInfo", false);
+    addAPI(CSharp.Assets.Scripts.GameSystem.CRoleInfo, "GetCurrentUTCTime", true);
+    addAPI(CSharp.Assets.Scripts.GameSystem.CRoleInfo, "bCanRecvCoin", false);
+    addAPI(CSharp.Assets.Scripts.GameSystem.CRoleInfo, "playerUllUID", false);
+    addAPI(CSharp.Assets.Scripts.GameSystem.CRoleInfo, "logicWorldID", false);
+    addAPI(CSharp.Assets.Scripts.GameSystem.CUseableManager, "CreateVirtualUseable", true);
+    addAPI(CSharp.Assets.Scripts.GameSystem.CUseableManager, "CreateUsableByResType", true);
+    addAPI(CSharp.Assets.Scripts.GameSystem.enVirtualItemType, "enDiamond", true);
+    addAPI(CSharp.Assets.Scripts.GameSystem.CTaskModel, "GetTask", false);
+    addAPI(CSharp.Assets.Scripts.GameSystem.CTaskModel, "task_Data", false);
+    addAPI(CSharp.Assets.Scripts.GameSystem.CTask, "State", true);
+    addAPI(CSharp.Assets.Scripts.GameSystem.CTask, "resAward", false);
+    addAPI(CSharp.Assets.Scripts.GameSystem.CTask, "SetState", false);
+    addAPI(CSharp.Assets.Scripts.GameSystem.CTask, "IsDoneNotCommited", false);
+    addAPI(CSharp.Assets.Scripts.GameSystem.CTask, "m_prerequisiteInfo", false);
+    addAPI(CSharp.Assets.Scripts.GameSystem.CTask, "m_taskType", false);
+    addAPI(CSharp.Assets.Scripts.GameSystem.CTask, "m_taskSubType", false);
+    addAPI(CSharp.Assets.Scripts.GameSystem.CTask, "IsDone", false);
+    addAPI(CSharp.ResData.ResTaskReward, "astRewardInfo", false);
+    addAPI(CSharp.Assets.Scripts.GameSystem.CombineData, "GetTask", false);
+    addAPI(CSharp.Assets.Scripts.GameSystem.CHeroSkin, "m_isAvatar", false);
+    addAPI(CSharp.Assets.Scripts.GameSystem.CHeroSkin, "m_heroId", false);
+    addAPI(CSharp.Assets.Scripts.GameSystem.CHeroDataFactory, "CreateHeroData", true);
+    addAPI(CSharp.Assets.Scripts.GameSystem.CBusinessLogicBaseInternal, "Start", false);
+    bqlog.SGameLog.info("[lazy_api] preload cost:{0}", global.puerts.LazyAPI.config.LAZY_API_PROFILE_TIMER);
+    global.puerts.LazyAPI.config.LAZY_API_PROFILE_TIMER = -1;
+  };
+}
+export { _default_ as default };
+
